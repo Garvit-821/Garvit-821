@@ -27,7 +27,7 @@
 | **Currently serving** | Founder & Full-Stack Engineer, [Stratrade](https://stratrade.in) (Feb 2026 –) · Tech Lead & Co-Lead, [Genesis](https://genesishacks.com) (May 2025 –) |
 | **Previous checkpoint** | [gpdev.in](https://gpdev.in) studio (Aug 2024 – Oct 2026): websites for the Embassy of Senegal in India and the NCORE Foundation |
 | **Pre-training** | coding since 2022 · BCA @ GGSIPU, Delhi (2026 – 2029) |
-| **Activity** | 650+ GitHub contributions in the last year |
+| **Activity** | 730+ GitHub contributions in the last year |
 | **Status** | 🟢 open to Software Engineering / AI internships |
 
 </td>
