@@ -68,22 +68,9 @@ Near 1, the rule was really learned. Near 0, it was scale-specific pattern match
 
 ## 🧩 Architecture
 
-```mermaid
-flowchart LR
-    I(["💡 your idea"]) --> R{{"router · top-k = all of them"}}
-    R --> F["🧱 Full-stack<br/>React · TypeScript · Supabase · FastAPI"]
-    R --> A["🧠 AI / LLM<br/>RAG · Ollama · LangChain · agents"]
-    R --> X["🔬 Research<br/>ConceptARC · program synthesis"]
-    R --> Z["🔐 Security<br/>RLS · AES-256-GCM · rate limiting"]
-    F & A & X & Z --> S(["🚀 shipped product"])
-
-    classDef io fill:#7C3AED,stroke:#A78BFA,color:#FFFFFF
-    classDef router fill:#4F46E5,stroke:#A78BFA,color:#FFFFFF
-    classDef expert fill:#161B22,stroke:#7C3AED,color:#E6EDF3
-    class I,S io
-    class R router
-    class F,A,X,Z expert
-```
+<p align="center">
+  <img src="assets/architecture.svg" width="100%" alt="The Transformer diagram from Attention Is All You Need, redrawn as Garvit-821. Bottom to top: your idea, idea embedding, positional encoding (Delhi, IST), then N blocks (N = 650+ commits a year) of multi-project attention with four heads (Stratrade, Lumina, Legal Cortex, OpenTrace), test and refactor, ship forward (React, TypeScript, Supabase, FastAPI), review and harden (RLS, AES-256-GCM, rate limits); then cut to an MVP, pick what matters, shipped product. Beside it, a config.json for Garvit821ForShipping: 4 attention heads, hidden_act execution, eos_token shipped." />
+</p>
 
 ## 🧬 Training data
 
