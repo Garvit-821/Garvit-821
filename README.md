@@ -27,7 +27,7 @@
 | **Currently serving** | Founder & Full-Stack Engineer, [Stratrade](https://stratrade.in) (Feb 2026 –) · Tech Lead & Co-Lead, [Genesis](https://genesishacks.com) (May 2025 –) |
 | **Previous checkpoint** | [gpdev.in](https://gpdev.in) studio (Aug 2024 – Oct 2026): websites for the Embassy of Senegal in India and the NCORE Foundation |
 | **Pre-training** | coding since 2022 · BCA @ GGSIPU, Delhi (2026 – 2029) |
-| **Activity** | 730+ GitHub contributions in the last year |
+| **Activity** | 1200+ GitHub contributions in the last year |
 | **Status** | 🟢 open to Software Engineering / AI internships |
 
 </td>
@@ -69,7 +69,7 @@ Near 1, the rule was really learned. Near 0, it was scale-specific pattern match
 ## 🧩 Architecture
 
 <p align="center">
-  <img src="assets/architecture.svg" width="100%" alt="The Transformer diagram from Attention Is All You Need, redrawn as Garvit-821. Bottom to top: your idea, idea embedding, positional encoding (Delhi, IST), then N blocks (N = 650+ commits a year) of multi-project attention with four heads (Stratrade, Lumina, Legal Cortex, OpenTrace), test and refactor, ship forward (React, TypeScript, Supabase, FastAPI), review and harden (RLS, AES-256-GCM, rate limits); then cut to an MVP, pick what matters, shipped product. Beside it, a config.json for Garvit821ForShipping: 4 attention heads, hidden_act execution, eos_token shipped." />
+  <img src="assets/architecture.svg" width="100%" alt="The Transformer diagram from Attention Is All You Need, redrawn as Garvit-821. Bottom to top: your idea, idea embedding, positional encoding (Delhi, IST), then N blocks (N = 1200+ commits a year) of multi-project attention with four heads (Stratrade, Lumina, Legal Cortex, OpenTrace), test and refactor, ship forward (React, TypeScript, Supabase, FastAPI), review and harden (RLS, AES-256-GCM, rate limits); then cut to an MVP, pick what matters, shipped product. Beside it, a config.json for Garvit821ForShipping: 4 attention heads, hidden_act execution, eos_token shipped." />
 </p>
 
 ## 🧬 Training data
